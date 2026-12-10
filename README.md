@@ -1,2 +1,2 @@
 # Honey-Pot
-Final Project for Ethical hacking
+A beginner-friendly Python honeypot that simulates a web service and logs incoming requests for cybersecurity analysis.
