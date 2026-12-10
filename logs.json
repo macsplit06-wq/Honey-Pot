@@ -1,0 +1,14 @@
+[
+    {
+        "timestamp": "2026-12-10T23:00:58.222634+00:00",
+        "source_ip": "127.0.0.1",
+        "requested_path": "/",
+        "method": "GET"
+    },
+    {
+        "timestamp": "2026-12-10T23:00:58.424792+00:00",
+        "source_ip": "127.0.0.1",
+        "requested_path": "/favicon.ico",
+        "method": "GET"
+    }
+]
